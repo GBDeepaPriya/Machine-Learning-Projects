@@ -109,7 +109,7 @@ Business Insights
 ---
 
 # 📂 Project Structure
-``text
+```text
 Social-Media-Sentiment-Analysis-Dashboard/
 │
 ├── main.py
@@ -155,3 +155,13 @@ pip install -r requirements.txt
 python main.py
 
 streamlit run app/streamlit_app.py
+
+# 📊 Sample Outputs
+<img width="600" height="500" alt="confusion_matrix" src="https://github.com/user-attachments/assets/4d2be1e5-45bd-43e2-8420-76796bef8c96" />
+<img width="1781" height="597" alt="Dashboard1" src="https://github.com/user-attachments/assets/3428857e-743e-4493-9da9-731af1567987" />
+<img width="1545" height="603" alt="Dashboard2" src="https://github.com/user-attachments/assets/cfc7360a-b177-4888-87b5-bcb13efd11cb" />
+<img width="1536" height="837" alt="Dashboard3" src="https://github.com/user-attachments/assets/0276f8e2-0af6-4d17-956b-d7805bc3fd16" />
+
+
+
+
