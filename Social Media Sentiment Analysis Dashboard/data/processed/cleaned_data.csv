@@ -1,0 +1,601 @@
+text,sentiment,cleaned_text
+Not bad not good,neutral,bad good
+Very frustrating,negative,frustrating
+Slow delivery,negative,slow delivery
+Nothing special,neutral,nothing special
+Worst service,negative,worst service
+I hate this product,negative,hate product
+Fantastic service,positive,fantastic service
+Terrible experience,negative,terrible experience
+Fantastic service,positive,fantastic service
+Bad customer support,negative,bad customer support
+Average experience,neutral,average experience
+Super fast shipping,positive,super fast shipping
+Quality is normal,neutral,quality normal
+Excellent customer support,positive,excellent customer support
+Very satisfied with delivery,positive,satisfied delivery
+Average experience,neutral,average experience
+Amazing experience,positive,amazing experience
+Worst service,negative,worst service
+It works fine,neutral,works fine
+Decent performance,neutral,decent performance
+Quality is normal,neutral,quality normal
+Best product ever,positive,best product ever
+Fantastic service,positive,fantastic service
+Really happy with purchase,positive,really happy purchase
+Not satisfied at all,negative,satisfied
+Very frustrating,negative,frustrating
+Worst service,negative,worst service
+I love this product,positive,love product
+Quality is normal,neutral,quality normal
+Product is okay,neutral,product okay
+I love this product,positive,love product
+Best product ever,positive,best product ever
+Best product ever,positive,best product ever
+Delivery was standard,neutral,delivery standard
+Very frustrating,negative,frustrating
+Highly recommend this,positive,highly recommend
+Bad customer support,negative,bad customer support
+Fantastic service,positive,fantastic service
+Decent performance,neutral,decent performance
+Slow delivery,negative,slow delivery
+Quality is normal,neutral,quality normal
+Nothing special,neutral,nothing special
+Amazing experience,positive,amazing experience
+Highly recommend this,positive,highly recommend
+Amazing experience,positive,amazing experience
+I hate this product,negative,hate product
+It works fine,neutral,works fine
+Waste of money,negative,waste money
+Highly recommend this,positive,highly recommend
+Excellent customer support,positive,excellent customer support
+Very disappointed,negative,disappointed
+Quality is normal,neutral,quality normal
+Poor quality,negative,poor quality
+Excellent customer support,positive,excellent customer support
+Very satisfied with delivery,positive,satisfied delivery
+Product is okay,neutral,product okay
+Waste of money,negative,waste money
+Decent performance,neutral,decent performance
+Not satisfied at all,negative,satisfied
+Best product ever,positive,best product ever
+Acceptable product,neutral,acceptable product
+Delivery was standard,neutral,delivery standard
+Excellent customer support,positive,excellent customer support
+Best product ever,positive,best product ever
+Fantastic service,positive,fantastic service
+Delivery was standard,neutral,delivery standard
+It works fine,neutral,works fine
+Slow delivery,negative,slow delivery
+Amazing experience,positive,amazing experience
+Amazing experience,positive,amazing experience
+Excellent customer support,positive,excellent customer support
+Excellent customer support,positive,excellent customer support
+Highly recommend this,positive,highly recommend
+Highly recommend this,positive,highly recommend
+Delivery was standard,neutral,delivery standard
+Very satisfied with delivery,positive,satisfied delivery
+Bad customer support,negative,bad customer support
+Waste of money,negative,waste money
+I love this product,positive,love product
+Bad customer support,negative,bad customer support
+Very frustrating,negative,frustrating
+Super fast shipping,positive,super fast shipping
+It is usable,neutral,usable
+Product is okay,neutral,product okay
+Product is okay,neutral,product okay
+Highly recommend this,positive,highly recommend
+Average experience,neutral,average experience
+Delivery was standard,neutral,delivery standard
+Amazing experience,positive,amazing experience
+Highly recommend this,positive,highly recommend
+Fantastic service,positive,fantastic service
+Best product ever,positive,best product ever
+Fantastic service,positive,fantastic service
+Poor quality,negative,poor quality
+It works fine,neutral,works fine
+It works fine,neutral,works fine
+Bad customer support,negative,bad customer support
+Fantastic service,positive,fantastic service
+Best product ever,positive,best product ever
+I hate this product,negative,hate product
+Acceptable product,neutral,acceptable product
+Bad customer support,negative,bad customer support
+Excellent customer support,positive,excellent customer support
+Bad customer support,negative,bad customer support
+Product is okay,neutral,product okay
+Fantastic service,positive,fantastic service
+I hate this product,negative,hate product
+Really happy with purchase,positive,really happy purchase
+It works fine,neutral,works fine
+Very satisfied with delivery,positive,satisfied delivery
+Highly recommend this,positive,highly recommend
+Average experience,neutral,average experience
+Very disappointed,negative,disappointed
+Acceptable product,neutral,acceptable product
+I hate this product,negative,hate product
+Slow delivery,negative,slow delivery
+Fantastic service,positive,fantastic service
+Best product ever,positive,best product ever
+Super fast shipping,positive,super fast shipping
+Nothing special,neutral,nothing special
+Fantastic service,positive,fantastic service
+Amazing experience,positive,amazing experience
+Waste of money,negative,waste money
+Very disappointed,negative,disappointed
+Poor quality,negative,poor quality
+Decent performance,neutral,decent performance
+It works fine,neutral,works fine
+Highly recommend this,positive,highly recommend
+Terrible experience,negative,terrible experience
+Great quality,positive,great quality
+Super fast shipping,positive,super fast shipping
+I love this product,positive,love product
+Amazing experience,positive,amazing experience
+Not bad not good,neutral,bad good
+Delivery was standard,neutral,delivery standard
+Excellent customer support,positive,excellent customer support
+Decent performance,neutral,decent performance
+Best product ever,positive,best product ever
+Really happy with purchase,positive,really happy purchase
+Very satisfied with delivery,positive,satisfied delivery
+Excellent customer support,positive,excellent customer support
+Waste of money,negative,waste money
+Acceptable product,neutral,acceptable product
+Not satisfied at all,negative,satisfied
+Worst service,negative,worst service
+Best product ever,positive,best product ever
+Super fast shipping,positive,super fast shipping
+Slow delivery,negative,slow delivery
+Excellent customer support,positive,excellent customer support
+Not bad not good,neutral,bad good
+Highly recommend this,positive,highly recommend
+Decent performance,neutral,decent performance
+Terrible experience,negative,terrible experience
+Very disappointed,negative,disappointed
+Really happy with purchase,positive,really happy purchase
+Very frustrating,negative,frustrating
+Very frustrating,negative,frustrating
+Bad customer support,negative,bad customer support
+Very disappointed,negative,disappointed
+Waste of money,negative,waste money
+Highly recommend this,positive,highly recommend
+Very disappointed,negative,disappointed
+Great quality,positive,great quality
+Best product ever,positive,best product ever
+Poor quality,negative,poor quality
+Nothing special,neutral,nothing special
+Super fast shipping,positive,super fast shipping
+Great quality,positive,great quality
+It works fine,neutral,works fine
+Poor quality,negative,poor quality
+It is usable,neutral,usable
+Very disappointed,negative,disappointed
+Not bad not good,neutral,bad good
+Amazing experience,positive,amazing experience
+Terrible experience,negative,terrible experience
+Not satisfied at all,negative,satisfied
+Average experience,neutral,average experience
+Very satisfied with delivery,positive,satisfied delivery
+Slow delivery,negative,slow delivery
+Amazing experience,positive,amazing experience
+Quality is normal,neutral,quality normal
+Super fast shipping,positive,super fast shipping
+Best product ever,positive,best product ever
+It is usable,neutral,usable
+Product is okay,neutral,product okay
+I hate this product,negative,hate product
+I hate this product,negative,hate product
+I hate this product,negative,hate product
+Very disappointed,negative,disappointed
+Poor quality,negative,poor quality
+Very disappointed,negative,disappointed
+Great quality,positive,great quality
+Product is okay,neutral,product okay
+Very disappointed,negative,disappointed
+Quality is normal,neutral,quality normal
+Very satisfied with delivery,positive,satisfied delivery
+Excellent customer support,positive,excellent customer support
+Acceptable product,neutral,acceptable product
+Average experience,neutral,average experience
+Acceptable product,neutral,acceptable product
+Very disappointed,negative,disappointed
+Average experience,neutral,average experience
+Decent performance,neutral,decent performance
+Terrible experience,negative,terrible experience
+Terrible experience,negative,terrible experience
+Very frustrating,negative,frustrating
+Slow delivery,negative,slow delivery
+Slow delivery,negative,slow delivery
+Delivery was standard,neutral,delivery standard
+Quality is normal,neutral,quality normal
+It works fine,neutral,works fine
+Slow delivery,negative,slow delivery
+Slow delivery,negative,slow delivery
+Decent performance,neutral,decent performance
+Great quality,positive,great quality
+Delivery was standard,neutral,delivery standard
+Average experience,neutral,average experience
+Product is okay,neutral,product okay
+Waste of money,negative,waste money
+It works fine,neutral,works fine
+Poor quality,negative,poor quality
+Very disappointed,negative,disappointed
+Very satisfied with delivery,positive,satisfied delivery
+Super fast shipping,positive,super fast shipping
+Very disappointed,negative,disappointed
+Excellent customer support,positive,excellent customer support
+Nothing special,neutral,nothing special
+Waste of money,negative,waste money
+It works fine,neutral,works fine
+I hate this product,negative,hate product
+Really happy with purchase,positive,really happy purchase
+Delivery was standard,neutral,delivery standard
+Quality is normal,neutral,quality normal
+Excellent customer support,positive,excellent customer support
+Delivery was standard,neutral,delivery standard
+Nothing special,neutral,nothing special
+Poor quality,negative,poor quality
+Fantastic service,positive,fantastic service
+Great quality,positive,great quality
+Very satisfied with delivery,positive,satisfied delivery
+Terrible experience,negative,terrible experience
+Very disappointed,negative,disappointed
+Amazing experience,positive,amazing experience
+Not satisfied at all,negative,satisfied
+Average experience,neutral,average experience
+Very frustrating,negative,frustrating
+Very disappointed,negative,disappointed
+Not satisfied at all,negative,satisfied
+Fantastic service,positive,fantastic service
+Product is okay,neutral,product okay
+Very disappointed,negative,disappointed
+Fantastic service,positive,fantastic service
+Delivery was standard,neutral,delivery standard
+Average experience,neutral,average experience
+Very disappointed,negative,disappointed
+Worst service,negative,worst service
+Excellent customer support,positive,excellent customer support
+Highly recommend this,positive,highly recommend
+Delivery was standard,neutral,delivery standard
+Not bad not good,neutral,bad good
+Average experience,neutral,average experience
+Slow delivery,negative,slow delivery
+Bad customer support,negative,bad customer support
+Delivery was standard,neutral,delivery standard
+Terrible experience,negative,terrible experience
+Super fast shipping,positive,super fast shipping
+Acceptable product,neutral,acceptable product
+Decent performance,neutral,decent performance
+Super fast shipping,positive,super fast shipping
+I love this product,positive,love product
+Slow delivery,negative,slow delivery
+Fantastic service,positive,fantastic service
+Average experience,neutral,average experience
+It works fine,neutral,works fine
+Worst service,negative,worst service
+Excellent customer support,positive,excellent customer support
+Waste of money,negative,waste money
+Not bad not good,neutral,bad good
+Great quality,positive,great quality
+I love this product,positive,love product
+Amazing experience,positive,amazing experience
+Excellent customer support,positive,excellent customer support
+Best product ever,positive,best product ever
+Not bad not good,neutral,bad good
+Delivery was standard,neutral,delivery standard
+Average experience,neutral,average experience
+Product is okay,neutral,product okay
+Product is okay,neutral,product okay
+Highly recommend this,positive,highly recommend
+Nothing special,neutral,nothing special
+Super fast shipping,positive,super fast shipping
+Slow delivery,negative,slow delivery
+Delivery was standard,neutral,delivery standard
+Very frustrating,negative,frustrating
+It works fine,neutral,works fine
+Very disappointed,negative,disappointed
+Nothing special,neutral,nothing special
+Delivery was standard,neutral,delivery standard
+Acceptable product,neutral,acceptable product
+Waste of money,negative,waste money
+Great quality,positive,great quality
+Very disappointed,negative,disappointed
+Acceptable product,neutral,acceptable product
+Slow delivery,negative,slow delivery
+Bad customer support,negative,bad customer support
+Decent performance,neutral,decent performance
+Decent performance,neutral,decent performance
+Amazing experience,positive,amazing experience
+Great quality,positive,great quality
+Amazing experience,positive,amazing experience
+Poor quality,negative,poor quality
+Fantastic service,positive,fantastic service
+Not satisfied at all,negative,satisfied
+Fantastic service,positive,fantastic service
+Bad customer support,negative,bad customer support
+Worst service,negative,worst service
+Not bad not good,neutral,bad good
+Nothing special,neutral,nothing special
+I love this product,positive,love product
+Very frustrating,negative,frustrating
+I love this product,positive,love product
+Not satisfied at all,negative,satisfied
+Best product ever,positive,best product ever
+Not satisfied at all,negative,satisfied
+Very frustrating,negative,frustrating
+Fantastic service,positive,fantastic service
+Decent performance,neutral,decent performance
+Not bad not good,neutral,bad good
+Super fast shipping,positive,super fast shipping
+Highly recommend this,positive,highly recommend
+It is usable,neutral,usable
+Product is okay,neutral,product okay
+Waste of money,negative,waste money
+Best product ever,positive,best product ever
+Amazing experience,positive,amazing experience
+Bad customer support,negative,bad customer support
+Very disappointed,negative,disappointed
+Quality is normal,neutral,quality normal
+I love this product,positive,love product
+Quality is normal,neutral,quality normal
+Super fast shipping,positive,super fast shipping
+I hate this product,negative,hate product
+Best product ever,positive,best product ever
+Really happy with purchase,positive,really happy purchase
+Highly recommend this,positive,highly recommend
+Super fast shipping,positive,super fast shipping
+It works fine,neutral,works fine
+Worst service,negative,worst service
+Very satisfied with delivery,positive,satisfied delivery
+Slow delivery,negative,slow delivery
+Slow delivery,negative,slow delivery
+Waste of money,negative,waste money
+Quality is normal,neutral,quality normal
+Very disappointed,negative,disappointed
+Worst service,negative,worst service
+Product is okay,neutral,product okay
+Great quality,positive,great quality
+Bad customer support,negative,bad customer support
+Decent performance,neutral,decent performance
+Fantastic service,positive,fantastic service
+Acceptable product,neutral,acceptable product
+Slow delivery,negative,slow delivery
+Best product ever,positive,best product ever
+It works fine,neutral,works fine
+Terrible experience,negative,terrible experience
+Bad customer support,negative,bad customer support
+I hate this product,negative,hate product
+Really happy with purchase,positive,really happy purchase
+Super fast shipping,positive,super fast shipping
+Best product ever,positive,best product ever
+Worst service,negative,worst service
+Best product ever,positive,best product ever
+Nothing special,neutral,nothing special
+Fantastic service,positive,fantastic service
+Product is okay,neutral,product okay
+Not bad not good,neutral,bad good
+It works fine,neutral,works fine
+Nothing special,neutral,nothing special
+Terrible experience,negative,terrible experience
+Highly recommend this,positive,highly recommend
+Terrible experience,negative,terrible experience
+I hate this product,negative,hate product
+Very disappointed,negative,disappointed
+Waste of money,negative,waste money
+Not bad not good,neutral,bad good
+Quality is normal,neutral,quality normal
+Decent performance,neutral,decent performance
+Product is okay,neutral,product okay
+Quality is normal,neutral,quality normal
+Excellent customer support,positive,excellent customer support
+I hate this product,negative,hate product
+Highly recommend this,positive,highly recommend
+Not satisfied at all,negative,satisfied
+Best product ever,positive,best product ever
+Very disappointed,negative,disappointed
+Worst service,negative,worst service
+I love this product,positive,love product
+Best product ever,positive,best product ever
+Quality is normal,neutral,quality normal
+Nothing special,neutral,nothing special
+Acceptable product,neutral,acceptable product
+Great quality,positive,great quality
+I hate this product,negative,hate product
+Average experience,neutral,average experience
+Terrible experience,negative,terrible experience
+Very disappointed,negative,disappointed
+Acceptable product,neutral,acceptable product
+Fantastic service,positive,fantastic service
+Acceptable product,neutral,acceptable product
+Amazing experience,positive,amazing experience
+I hate this product,negative,hate product
+It is usable,neutral,usable
+Product is okay,neutral,product okay
+Quality is normal,neutral,quality normal
+Very disappointed,negative,disappointed
+Very satisfied with delivery,positive,satisfied delivery
+Fantastic service,positive,fantastic service
+Very satisfied with delivery,positive,satisfied delivery
+Super fast shipping,positive,super fast shipping
+Not bad not good,neutral,bad good
+Decent performance,neutral,decent performance
+Best product ever,positive,best product ever
+Super fast shipping,positive,super fast shipping
+Slow delivery,negative,slow delivery
+Best product ever,positive,best product ever
+Amazing experience,positive,amazing experience
+Product is okay,neutral,product okay
+Product is okay,neutral,product okay
+Very disappointed,negative,disappointed
+I love this product,positive,love product
+Excellent customer support,positive,excellent customer support
+I hate this product,negative,hate product
+It is usable,neutral,usable
+Very disappointed,negative,disappointed
+Really happy with purchase,positive,really happy purchase
+Terrible experience,negative,terrible experience
+Waste of money,negative,waste money
+Amazing experience,positive,amazing experience
+Excellent customer support,positive,excellent customer support
+Very disappointed,negative,disappointed
+Acceptable product,neutral,acceptable product
+Waste of money,negative,waste money
+Terrible experience,negative,terrible experience
+Terrible experience,negative,terrible experience
+Fantastic service,positive,fantastic service
+Slow delivery,negative,slow delivery
+It works fine,neutral,works fine
+Bad customer support,negative,bad customer support
+Very satisfied with delivery,positive,satisfied delivery
+Very frustrating,negative,frustrating
+Acceptable product,neutral,acceptable product
+Terrible experience,negative,terrible experience
+I hate this product,negative,hate product
+Very disappointed,negative,disappointed
+Very frustrating,negative,frustrating
+Amazing experience,positive,amazing experience
+Not bad not good,neutral,bad good
+Bad customer support,negative,bad customer support
+Not satisfied at all,negative,satisfied
+Excellent customer support,positive,excellent customer support
+Amazing experience,positive,amazing experience
+Average experience,neutral,average experience
+Not bad not good,neutral,bad good
+Very satisfied with delivery,positive,satisfied delivery
+Terrible experience,negative,terrible experience
+Highly recommend this,positive,highly recommend
+It is usable,neutral,usable
+Highly recommend this,positive,highly recommend
+Best product ever,positive,best product ever
+Highly recommend this,positive,highly recommend
+Terrible experience,negative,terrible experience
+Amazing experience,positive,amazing experience
+Average experience,neutral,average experience
+Poor quality,negative,poor quality
+Bad customer support,negative,bad customer support
+I hate this product,negative,hate product
+Not bad not good,neutral,bad good
+Very frustrating,negative,frustrating
+Decent performance,neutral,decent performance
+Worst service,negative,worst service
+Not satisfied at all,negative,satisfied
+Bad customer support,negative,bad customer support
+Bad customer support,negative,bad customer support
+Great quality,positive,great quality
+Really happy with purchase,positive,really happy purchase
+Quality is normal,neutral,quality normal
+Bad customer support,negative,bad customer support
+Product is okay,neutral,product okay
+Super fast shipping,positive,super fast shipping
+Amazing experience,positive,amazing experience
+Worst service,negative,worst service
+Acceptable product,neutral,acceptable product
+Best product ever,positive,best product ever
+Great quality,positive,great quality
+Not bad not good,neutral,bad good
+Excellent customer support,positive,excellent customer support
+Very disappointed,negative,disappointed
+Fantastic service,positive,fantastic service
+Terrible experience,negative,terrible experience
+Quality is normal,neutral,quality normal
+Delivery was standard,neutral,delivery standard
+Bad customer support,negative,bad customer support
+Highly recommend this,positive,highly recommend
+It works fine,neutral,works fine
+Highly recommend this,positive,highly recommend
+Acceptable product,neutral,acceptable product
+Decent performance,neutral,decent performance
+Quality is normal,neutral,quality normal
+Waste of money,negative,waste money
+I hate this product,negative,hate product
+Fantastic service,positive,fantastic service
+I love this product,positive,love product
+It works fine,neutral,works fine
+Waste of money,negative,waste money
+Worst service,negative,worst service
+Best product ever,positive,best product ever
+Not satisfied at all,negative,satisfied
+Average experience,neutral,average experience
+Average experience,neutral,average experience
+Excellent customer support,positive,excellent customer support
+Great quality,positive,great quality
+Excellent customer support,positive,excellent customer support
+Very frustrating,negative,frustrating
+Not satisfied at all,negative,satisfied
+Worst service,negative,worst service
+It is usable,neutral,usable
+Great quality,positive,great quality
+Quality is normal,neutral,quality normal
+Fantastic service,positive,fantastic service
+It is usable,neutral,usable
+Slow delivery,negative,slow delivery
+Not satisfied at all,negative,satisfied
+Best product ever,positive,best product ever
+Delivery was standard,neutral,delivery standard
+It works fine,neutral,works fine
+Waste of money,negative,waste money
+Excellent customer support,positive,excellent customer support
+Very satisfied with delivery,positive,satisfied delivery
+Best product ever,positive,best product ever
+It is usable,neutral,usable
+It is usable,neutral,usable
+Very frustrating,negative,frustrating
+Best product ever,positive,best product ever
+Very frustrating,negative,frustrating
+It is usable,neutral,usable
+Fantastic service,positive,fantastic service
+Very frustrating,negative,frustrating
+Poor quality,negative,poor quality
+Fantastic service,positive,fantastic service
+Fantastic service,positive,fantastic service
+Super fast shipping,positive,super fast shipping
+Worst service,negative,worst service
+Very frustrating,negative,frustrating
+Best product ever,positive,best product ever
+Fantastic service,positive,fantastic service
+Great quality,positive,great quality
+Not bad not good,neutral,bad good
+Poor quality,negative,poor quality
+Excellent customer support,positive,excellent customer support
+It works fine,neutral,works fine
+Decent performance,neutral,decent performance
+Really happy with purchase,positive,really happy purchase
+Average experience,neutral,average experience
+I love this product,positive,love product
+Not bad not good,neutral,bad good
+Excellent customer support,positive,excellent customer support
+Worst service,negative,worst service
+Excellent customer support,positive,excellent customer support
+Great quality,positive,great quality
+Highly recommend this,positive,highly recommend
+Worst service,negative,worst service
+Really happy with purchase,positive,really happy purchase
+Fantastic service,positive,fantastic service
+Waste of money,negative,waste money
+Highly recommend this,positive,highly recommend
+Very frustrating,negative,frustrating
+Worst service,negative,worst service
+Decent performance,neutral,decent performance
+I hate this product,negative,hate product
+It works fine,neutral,works fine
+Excellent customer support,positive,excellent customer support
+Decent performance,neutral,decent performance
+Best product ever,positive,best product ever
+Very disappointed,negative,disappointed
+Average experience,neutral,average experience
+Nothing special,neutral,nothing special
+Very frustrating,negative,frustrating
+Not satisfied at all,negative,satisfied
+Great quality,positive,great quality
+Worst service,negative,worst service
+Terrible experience,negative,terrible experience
+Poor quality,negative,poor quality
+Product is okay,neutral,product okay
+Highly recommend this,positive,highly recommend
+Not bad not good,neutral,bad good
+Amazing experience,positive,amazing experience
+Acceptable product,neutral,acceptable product
+I love this product,positive,love product
+Great quality,positive,great quality
+Very satisfied with delivery,positive,satisfied delivery
