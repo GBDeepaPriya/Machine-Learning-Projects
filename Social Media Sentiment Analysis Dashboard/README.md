@@ -109,7 +109,7 @@ Business Insights
 ---
 
 # 📂 Project Structure
-`` text
+``text
 Social-Media-Sentiment-Analysis-Dashboard/
 │
 ├── main.py
